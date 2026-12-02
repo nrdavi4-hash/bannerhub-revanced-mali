@@ -1,4 +1,4 @@
-rootProject.name = "bannerhub-revanced"
+rootProject.name = "bannerhub-revanced-mali"
 
 pluginManagement {
     repositories {
